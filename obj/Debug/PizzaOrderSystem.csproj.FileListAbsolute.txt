@@ -1,0 +1,11 @@
+F:\Projects On GitHub\PizzaProject\obj\Debug\PizzaOrderSystem.csproj.AssemblyReference.cache
+F:\Projects On GitHub\PizzaProject\obj\Debug\PizzaProject.exe.config
+F:\Projects On GitHub\PizzaProject\obj\Debug\PizzaOrderSystem.Form1.resources
+F:\Projects On GitHub\PizzaProject\obj\Debug\PizzaProject.Properties.Resources.resources
+F:\Projects On GitHub\PizzaProject\obj\Debug\PizzaOrderSystem.csproj.GenerateResource.cache
+F:\Projects On GitHub\PizzaProject\obj\Debug\PizzaOrderSystem.csproj.CoreCompileInputs.cache
+F:\Projects On GitHub\PizzaProject\obj\Debug\PizzaProject.exe
+F:\Projects On GitHub\PizzaProject\obj\Debug\PizzaProject.pdb
+F:\Projects On GitHub\PizzaProject\bin\Debug\PizzaProject.exe.config
+F:\Projects On GitHub\PizzaProject\bin\Debug\PizzaProject.exe
+F:\Projects On GitHub\PizzaProject\bin\Debug\PizzaProject.pdb
